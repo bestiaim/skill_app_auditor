@@ -1,9 +1,6 @@
 # application-security-auditor
 
 - **Version**: `0.2.1`
-- **Phase**: `Phase 5B.2.1 — Public Content Minimization Complete`
-- **Status**: `Release Candidate — ready for public publication`
-
 Skill profesional, autocontenida, modular, extensible y agnóstica del proveedor para auditar la
 seguridad de aplicaciones y, exclusivamente bajo aprobación humana explícita, proponer e implementar
 remediaciones o hardening.
