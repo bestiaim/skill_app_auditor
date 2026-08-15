@@ -51,6 +51,11 @@ Empezar siempre leyendo `SKILL.md`. A continuación, según el tipo de aplicaci�
 correspondiente en `workflows/` y cargar los módulos de `checks/`, `knowledge/` y `tools/` pertinentes.
 Ver `CONTRIBUTING.md` para añadir contenido sin reescribir el núcleo.
 
+## Ejemplos
+
+- `examples/calculadora-tefim/` — informe real de auditoría (MODE 1, white-box) sobre una app híbrida
+  Android (Capacitor 7), saneado para publicación. Referencia de cómo se ve un informe final completo.
+
 ## Integridad
 
 La integridad del contenido funcional se conserva byte a byte respecto al paquete validado.

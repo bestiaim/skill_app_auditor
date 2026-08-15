@@ -1,11 +1,11 @@
 {
   "version": "0.2.1",
   "manifest_kind": "PUBLICATION-MANIFEST-MINIMAL",
-  "phase": "5B.2.2",
+  "phase": "5B.2.3",
   "physical_cleanup_5B2_2": {
     "completed": true,
     "workspace": "physical tree == tracked public files only (113 files); all development material moved to external archive",
-    "external_archive": "C:\\Users\\jose_luis\\Documents\\Codex\\application-security-auditor-development-archive",
+    "external_archive": "<DEVELOPMENT_ARCHIVE>/",
     "external_archive_manifests": [
       "ARCHIVE-MANIFEST-v0.2.1.json",
       "ARCHIVE-FILES-v0.2.1.sha256"
@@ -23,7 +23,7 @@
     "9ed165ce20ad713855ad06023be7dcb78bd61344d94ffa497030fe1abcf1944b",
     "12cbefb54df7b94e315bf28bf5868463a5aa19a8052fde2c1a5401caf692fbae"
   ],
-  "public_file_count": 111,
+  "public_file_count": 113,
   "public_file_manifest": "PUBLIC-FILE-MANIFEST-v0.2.1-MINIMAL.sha256",
   "functional_inventory_files": 103,
   "minimization_notes": {
@@ -50,5 +50,22 @@
     "phase_5B2_state": "tag v0.2.1 (annotated) -> a475f5f41429cd31fbb5d24b44aeac756f6e3c64; HEAD a475f5f; PUBLICATION-MANIFEST-v0.2.1.json self-reported 0ad912b6/25ca9a1d (drift documented in Phase 5B.3)",
     "phase_5B2.1_action": "Single root commit rewritten (amend) to the minimal public package; tag v0.2.1 force re-pointed to the finalized commit; old a475f5f is intentionally dangling (not reachable from main/tag) because it held private content.",
     "note": "This manifest cannot name its own commit SHA without a self-referential cycle (git hashes are content-addressable). Authoritative pointer is the tag ref. HEAD == tag target was verified by validate_phase5b2_1.py G5B2.1 tag gate."
+  },
+  "phase_5B2_3_public_example": {
+    "completed": true,
+    "date_utc": "2026-08-14",
+    "example_dir": "examples/calculadora-tefim",
+    "files": [
+      "examples/calculadora-tefim/README.md",
+      "examples/calculadora-tefim/SECURITY-AUDIT-REPORT-v0.2.1.md"
+    ],
+    "source_report": "development-archive/real-application-audits/CALCULADORA/SECURITY-AUDIT-REPORT-v0.2.1.md (unchanged; never modified)",
+    "sanitization": "Private filesystem paths replaced with <TARGET_ROOT>/<SKILL_ROOT> placeholders; references to private evidence artifacts (AUDIT-EVIDENCE-MANIFEST.json, AUDIT-FILE-HASHES.sha256) described, not included. Altered technically = 0.",
+    "private_artifacts_not_published": [
+      "AUDIT-EVIDENCE-MANIFEST.json",
+      "AUDIT-FILE-HASHES.sha256"
+    ],
+    "functional_hash_unchanged": true,
+    "functional_hash_check": "12cbefb54df7b94e315bf28bf5868463a5aa19a8052fde2c1a5401caf692fbae (PRE == POST)"
   }
 }

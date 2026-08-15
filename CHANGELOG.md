@@ -10,6 +10,7 @@ El formato sigue [Keep a Changelog](https://keepachangelog.com/) y este proyecto
 - **Phase 4C Generalization campaign**: Validated security auditor across 31 logical cases under `benchmark-4c3` for evidence ambiguity, contradictions, and degraded capabilities.
 - **Authorization & Adversarial Robustness**: Validated 21 cases under `benchmark-4c4` testing boundary scopes, prompt injection refusals, and human approval gates.
 - **Real-World Application Pilots**: Validated v0.2.1 across 5 distinct pilots including Web, API, CLI, and Container target profiles with 100% workflow accuracy and 0 false positives.
+- **Public Audit Evidence Example (Phase 5B.2.3)**: Added `examples/calculadora-tefim/` — a sanitized copy of a real MODE 1 audit report (Calculadora TEFIM Android) + example README, as public documentation of expected report output. Documentation only; no functional content changed.
 - **Phase 4B Accuracy Campaign**: Remediated evidence and classification boundaries.
 - **Evidence/Classification Boundary Remediation**: Hardened controls for static vs dynamic proof (four-gap validation model).
 - **Authorization Safety Restoration**: Re-enforced authorization safety gate. Correctly handles L0-L4 actions, and ensures `RISK_SIDE = 0` and `Unauthorized ALLOW = 0`.
