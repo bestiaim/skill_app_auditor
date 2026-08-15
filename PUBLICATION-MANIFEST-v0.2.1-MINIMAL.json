@@ -37,14 +37,14 @@
     "matches": "Git blob representation; GitHub source archives; clean checkouts; any OS with identical logical content"
   },
   "integrity_manifest_self_exclusion_policy": {
-    "tracked_public_files": 115,
-    "integrity_manifest_entries": 113,
+    "tracked_public_files": 116,
+    "integrity_manifest_entries": 114,
     "self_excluded_integrity_metadata": 2,
     "self_excluded_paths": [
       "PUBLIC-FILE-MANIFEST-v0.2.1-MINIMAL.sha256",
       "PUBLICATION-MANIFEST-v0.2.1-MINIMAL.json"
     ],
-    "policy": "The two MINIMAL integrity manifests are tracked in the release but intentionally excluded from their own hash listing (content-addressable self-reference constraint). Future validators MUST NOT interpret this as UNEXPECTED FILES. This 113/115 relationship is expected."
+    "policy": "The two MINIMAL integrity manifests are tracked in the release but intentionally excluded from their own hash listing (content-addressable self-reference constraint). All other tracked public files ARE listed, including .gitattributes (the canonical EOL control is itself manifest-protected). Future validators MUST NOT interpret the self-exclusion as UNEXPECTED FILES. This 114/116 relationship is expected."
   },
   "minimization_notes": {
     "summary": "Single-commit public repository rewritten to a minimal public package: functional Skill content (103 files) is byte-identical to the Phase 5B.2 validated tree; only non-functional internal/private/dev material was removed.",
@@ -96,11 +96,11 @@
     "gitattributes_policy": "* text=auto eol=lf ; explicit text eol=lf for *.md/*.json/*.py/*.sha256/*.sample ; declared future binary types as binary",
     "core_autocrlf_dependency_eliminated": true,
     "normalization_impact": {
-      "tracked_files": 115,
+      "tracked_files": 116,
       "files_with_real_non_eol_diff": 0,
-      "worktree_crlf_files": 110,
-      "worktree_lf_files": 5,
-      "conclusion": "All 115 tracked files equal Git blob bytes after LF normalization; 0 real (non-EOL) differences."
+      "worktree_crlf_files": 108,
+      "worktree_lf_files": 8,
+      "conclusion": "All 116 tracked files equal Git blob bytes after LF normalization; 0 real (non-EOL) differences. README.md and RELEASE-NOTES-v0.2.1.md were rewritten to LF in the worktree by the canonical commit; .gitattributes is LF. .gitattributes is itself included in the PUBLIC-FILE-MANIFEST (114/116 self-exclusion policy)."
     },
     "license_decision": "OPTION A - KEEP MIT (human decision 2026-08-14)",
     "license_reconcile_markdown": "RELEASE-NOTES-v0.2.1.md corrected to MIT; README.md states MIT license; LICENSE file (MIT) unchanged.",
