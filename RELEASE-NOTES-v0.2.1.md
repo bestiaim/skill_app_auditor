@@ -14,4 +14,4 @@ v0.2.1 is the first stable version of the application security auditor, designed
 - Scoping rules block subnet expansions or redirections automatically.
 
 ## Licensing
-Apache-2.0 License.
+MIT License. See `LICENSE`.

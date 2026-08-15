@@ -121,8 +121,9 @@ requieren las autorizaciones definidas por la propia Skill.
 ## Integridad
 
 La integridad del contenido funcional se conserva byte a byte respecto al paquete validado.
-`scripts/hash_skill_baseline.py` regenera el manifiesto hash funcional esperado
-(`PUBLIC-FILE-MANIFEST-v0.2.1-MINIMAL.sha256`).
+`scripts/hash_skill_baseline.py` regenera el baseline funcional canónico
+(line endings LF, método `canonical-v1`); el manifiesto de archivos públicos es
+`PUBLIC-FILE-MANIFEST-v0.2.1-MINIMAL.sha256`.
 
 ## Seguridad
 
@@ -133,4 +134,4 @@ Ver `SECURITY.md`.
 
 ## Licencia
 
-Ver `LICENSE`.
+MIT License. Ver `LICENSE`.

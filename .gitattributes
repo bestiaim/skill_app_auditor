@@ -1,0 +1,30 @@
+# Git line-ending policy (Phase 5B.3.2)
+# Reference: PHASE-5B3.2-GITATTRIBUTES-DESIGN.md
+#
+# Canonical Git representation is LF for all tracked text files.
+# This removes dependency on author workstation `core.autocrlf`.
+#
+# All files currently tracked are text (110 *.md, 1 *.json, 1 *.py,
+# 1 *.sha256, 1 .gitignore, 1 LICENSE). No binary files are tracked;
+# no binary rules are declared.
+
+* text=auto eol=lf
+
+# Explicit text normalization for known plain-text types.
+*.md    text eol=lf
+*.json  text eol=lf
+*.py    text eol=lf
+*.sha256 text eol=lf
+*.sample text eol=lf
+
+# Declare future binary types explicitly should they ever be added,
+# so they are never line-ending normalized or sniffed as text.
+*.png   binary
+*.jpg   binary
+*.jpeg  binary
+*.gif   binary
+*.ico   binary
+*.zip   binary
+*.apk   binary
+*.aab   binary
+*.pdf   binary

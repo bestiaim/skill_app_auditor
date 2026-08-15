@@ -18,14 +18,34 @@
   "publication_method": "GitHub Desktop/manual",
   "authoritative_ref": "refs/tags/v0.2.1",
   "tag": "v0.2.1",
-  "functional_hash_public_set": "12cbefb54df7b94e315bf28bf5868463a5aa19a8052fde2c1a5401caf692fbae",
+  "functional_hash_public_set": "7987d85c1518efc00788670bffd1e931937fa927f1bc7ee70aed4d2dd6ead76b",
   "functional_hash_public_set_variants": [
-    "9ed165ce20ad713855ad06023be7dcb78bd61344d94ffa497030fe1abcf1944b",
-    "12cbefb54df7b94e315bf28bf5868463a5aa19a8052fde2c1a5401caf692fbae"
+    "7987d85c1518efc00788670bffd1e931937fa927f1bc7ee70aed4d2dd6ead76b",
+    "97cda24908d44f6dcf85b0df20a7d5c9ceb6c608051fe00c13277f7d61ed9c3d"
+  ],
+  "functional_hash_legacy_declared_before_5B3_2": [
+    "12cbefb54df7b94e315bf28bf5868463a5aa19a8052fde2c1a5401caf692fbae",
+    "9ed165ce20ad713855ad06023be7dcb78bd61344d94ffa497030fe1abcf1944b"
   ],
   "public_file_count": 113,
   "public_file_manifest": "PUBLIC-FILE-MANIFEST-v0.2.1-MINIMAL.sha256",
   "functional_inventory_files": 103,
+  "canonical_integrity_methodology": {
+    "method": "canonical-v1",
+    "description": "Per-file SHA-256 over LF-normalized file bytes (equivalent to Git canonical blob bytes); lexicographic relative paths; line format '<sha256>  <path>'; UTF-8 no BOM; LF framing; trailing newline; composite = SHA-256 of generated frame bytes.",
+    "os_independent": true,
+    "matches": "Git blob representation; GitHub source archives; clean checkouts; any OS with identical logical content"
+  },
+  "integrity_manifest_self_exclusion_policy": {
+    "tracked_public_files": 115,
+    "integrity_manifest_entries": 113,
+    "self_excluded_integrity_metadata": 2,
+    "self_excluded_paths": [
+      "PUBLIC-FILE-MANIFEST-v0.2.1-MINIMAL.sha256",
+      "PUBLICATION-MANIFEST-v0.2.1-MINIMAL.json"
+    ],
+    "policy": "The two MINIMAL integrity manifests are tracked in the release but intentionally excluded from their own hash listing (content-addressable self-reference constraint). Future validators MUST NOT interpret this as UNEXPECTED FILES. This 113/115 relationship is expected."
+  },
   "minimization_notes": {
     "summary": "Single-commit public repository rewritten to a minimal public package: functional Skill content (103 files) is byte-identical to the Phase 5B.2 validated tree; only non-functional internal/private/dev material was removed.",
     "removed_no_remote_push": true,
@@ -66,6 +86,29 @@
       "AUDIT-FILE-HASHES.sha256"
     ],
     "functional_hash_unchanged": true,
-    "functional_hash_check": "12cbefb54df7b94e315bf28bf5868463a5aa19a8052fde2c1a5401caf692fbae (PRE == POST)"
+    "functional_hash_check": "12cbefb54df7b94e315bf28bf5868463a5aa19a8052fde2c1a5401caf692fbae (PRE == POST — legacy method)"
+  },
+  "phase_5B3_2_reconciliation": {
+    "completed": true,
+    "date_utc": "2026-08-14",
+    "canonical_eol": "LF",
+    "gitattributes_added": true,
+    "gitattributes_policy": "* text=auto eol=lf ; explicit text eol=lf for *.md/*.json/*.py/*.sha256/*.sample ; declared future binary types as binary",
+    "core_autocrlf_dependency_eliminated": true,
+    "normalization_impact": {
+      "tracked_files": 115,
+      "files_with_real_non_eol_diff": 0,
+      "worktree_crlf_files": 110,
+      "worktree_lf_files": 5,
+      "conclusion": "All 115 tracked files equal Git blob bytes after LF normalization; 0 real (non-EOL) differences."
+    },
+    "license_decision": "OPTION A - KEEP MIT (human decision 2026-08-14)",
+    "license_reconcile_markdown": "RELEASE-NOTES-v0.2.1.md corrected to MIT; README.md states MIT license; LICENSE file (MIT) unchanged.",
+    "main_tag_policy": "RELEASE v0.2.1 represents an immutable release snapshot at tag v0.2.1 -> 46da880. main may contain subsequent documentation/integrity maintenance commits. Validators MUST compare release content against ITS TAG, not against current main HEAD.",
+    "versioning": "KEEP v0.2.1 (human decision) - corrections are metadata/docs/.gitattributes/validator/methodology only; functional content unchanged.",
+    "functional_hash_before_5B3_2_declared": "12cbefb54df7b94e315bf28bf5868463a5aa19a8052fde2c1a5401caf692fbae (legacy CRLF-framed method)",
+    "functional_composite_after_5B3_2": "7987d85c1518efc00788670bffd1e931937fa927f1bc7ee70aed4d2dd6ead76b",
+    "generator_validator_method_unified": true,
+    "generator_validator_note": "generator (scripts/hash_skill_baseline.py) and validator (integrated --verify mode + canonical validator) use the SAME canonical-v1 composite definition; the Phase 5B.3 independent values 37742b6e/78539f7f are superseded as method-divergent and are not part of the canonical methodology."
   }
 }
