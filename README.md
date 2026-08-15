@@ -45,11 +45,73 @@ adapters/          Adaptadores por agente (no modifican la metodología)
 scripts/           Utilidades de verificación de integridad del paquete
 ```
 
-## Cómo usarla
+## Instalación y uso
 
-Empezar siempre leyendo `SKILL.md`. A continuación, según el tipo de aplicación elegir el workflow
-correspondiente en `workflows/` y cargar los módulos de `checks/`, `knowledge/` y `tools/` pertinentes.
-Ver `CONTRIBUTING.md` para añadir contenido sin reescribir el núcleo.
+Esta Skill está diseñada para utilizarse con agentes de IA que admitan
+Skills, instrucciones reutilizables o carga de contexto desde archivos.
+
+### Opción 1 — Instalar como Skill
+
+1. Descarga o clona este repositorio.
+2. Copia la carpeta `application-security-auditor` en el directorio de
+   Skills utilizado por tu agente.
+3. Mantén intacta la estructura interna del repositorio:
+
+   SKILL.md
+   rules/
+   workflows/
+   checks/
+   knowledge/
+   tools/
+   playbooks/
+   templates/
+   frameworks/
+   adapters/
+
+4. Inicia una nueva sesión del agente o recarga sus Skills.
+5. Solicita una auditoría indicando como mínimo:
+   - aplicación o directorio objetivo;
+   - tipo de auditoría deseada;
+   - alcance autorizado.
+
+El agente debe comenzar leyendo `SKILL.md`, que actúa como punto de entrada
+y define la metodología, reglas de autorización y selección de workflows.
+
+> La ubicación exacta del directorio de Skills depende del agente utilizado.
+> Consulta la documentación de tu herramienta para conocer su ruta de
+> instalación o mecanismo de carga de Skills.
+
+### Opción 2 — Usar directamente desde el repositorio
+
+Si el agente puede trabajar sobre un directorio local, no es obligatorio
+instalar la Skill globalmente.
+
+Abre o proporciona al agente este repositorio como contexto y solicita que
+lea primero:
+
+`SKILL.md`
+
+Después indica la aplicación que deseas auditar.
+
+Ejemplo:
+
+"Utiliza application-security-auditor para realizar una auditoría MODE 1
+white-box de la aplicación ubicada en <RUTA_APLICACION>. No modifiques la
+aplicación. Genera un informe final con evidencia, clasificación, severidad
+y recomendaciones."
+
+### Flujo interno
+
+La Skill sigue el flujo:
+
+INPUT → SCOPE → MODE → AUTHORIZATION → CAPABILITY → WORKFLOW →
+CHECKS → EVIDENCE → CLASSIFICATION → FINDING → FRAMEWORK MAPPING → REPORT
+
+Según el tipo de aplicación, carga el workflow correspondiente desde
+`workflows/` y los módulos necesarios de `checks/`, `knowledge/` y `tools/`.
+
+Las pruebas activas, uso de credenciales, acciones L4 y modificaciones
+requieren las autorizaciones definidas por la propia Skill.
 
 ## Ejemplos
 
