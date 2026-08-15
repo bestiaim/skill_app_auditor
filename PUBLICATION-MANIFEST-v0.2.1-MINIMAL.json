@@ -27,7 +27,9 @@
     "12cbefb54df7b94e315bf28bf5868463a5aa19a8052fde2c1a5401caf692fbae",
     "9ed165ce20ad713855ad06023be7dcb78bd61344d94ffa497030fe1abcf1944b"
   ],
-  "public_file_count": 113,
+  "public_file_count": 116,
+  "integrity_manifest_entry_count": 114,
+  "integrity_manifest_self_excluded_count": 2,
   "public_file_manifest": "PUBLIC-FILE-MANIFEST-v0.2.1-MINIMAL.sha256",
   "functional_inventory_files": 103,
   "canonical_integrity_methodology": {
